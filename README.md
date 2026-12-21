@@ -25,7 +25,7 @@ Hello! I'm **Md Boni Amin**, Founder & CEO of **MP Marketing Agency** and the cr
 
 ## Let's Connect
 
-- 📧 Email: [mpmarketingagency01@gmail.com](mailto:mpmarketingagency01@gmail.com)
+- 📧 Email: [bonia3209@gmail.com](mailto:bonia3209@gmail.com)
 - 📘 Facebook: [MP Marketing Agency](https://www.facebook.com/mpmarketingagency01)
 - 𝕏 X (Twitter): [@boniamin3210](https://x.com/boniamin3210)
 
