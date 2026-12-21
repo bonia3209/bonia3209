@@ -1,4 +1,4 @@
-![Md Boni Amin](md-boni-amin-github-banner.jpg)
+![Md Boni Amin](md-boni-amin-github-banner-v2.jpg)
 
 # Md Boni Amin
 
