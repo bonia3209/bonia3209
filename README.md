@@ -1,3 +1,5 @@
+![Md Boni Amin](md-boni-amin-github-banner.jpg)
+
 # Md Boni Amin
 
 **Founder & CEO, MP Marketing Agency | Digital Marketing, AI Automation & Content Creator**
